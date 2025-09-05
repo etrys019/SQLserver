@@ -1,0 +1,16 @@
+# Visual Studio
+*.user
+*.suo
+*.log
+*.vs/
+bin/
+obj/
+
+# Windows
+Thumbs.db
+Desktop.ini
+AppData/
+*.tmp
+
+# その他
+*.DS_Store
